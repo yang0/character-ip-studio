@@ -1,0 +1,897 @@
+schema_version: '2.0'
+title: Character IP Studio rendering media library
+description: 这里的 42 个条目只决定线条、媒介、材质、色彩、光影、背景和呈现 QA。预览人物按 references/library-preview-diversity.md 在全库中多样化分配，但不用于定义用户身份。它们不定义人物骨架、头身比例、五官结构、解剖或身份特征；这些内容由
+  character-design-director 的人物造型类型 (PG)、参考身份锁 (Identity Lock) 和用户明确要求决定。
+styles:
+- id: MS-01
+  name: 极简圆润
+  preview_asset: assets/style-library/previews/MS-01.png
+  summary: 少量大色块、干净边缘和克制的平面表达。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 极简平面插画
+  line: 均匀、厚重、圆端的单一线宽，或不使用轮廓。
+  material: 纯净哑光色块，不模拟真实表面。
+  color: 清晰的高对比色块关系，颜色数量由角色设计锁决定。
+  lighting: 无戏剧光影，使用平整的色面关系。
+  background: 单一、平整、低干扰的纯色背景。
+  forbidden:
+  - 立体玩具高光
+  - 复杂纹理
+  - 场景物件
+  - 文字和标志
+  qa:
+  - 媒介一眼可辨
+  - 不改变设计锁中的轮廓和比例
+  - 全身单主体不裁切
+- id: MS-02
+  name: 清透扁平
+  preview_asset: assets/style-library/previews/MS-02.png
+  summary: 清楚平涂、轻盈留白和现代数字界面气质。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 数字扁平插画
+  line: 尽量无轮廓；必要时使用稳定、清楚的细线。
+  material: 干净不透明平涂，不模拟玻璃或真实表面。
+  color: 明快但受控的平面配色，保留设计锁指定色彩。
+  lighting: 无复杂阴影，以平面明度区分层级。
+  background: 低对比清透单色底，不加渐变和环境物件。
+  forbidden:
+  - 强三维建模
+  - 玻璃质感
+  - 渐变背景
+  - 文字和图标
+  qa:
+  - 平涂边缘清楚
+  - 设计锁的结构不被无轮廓处理抹掉
+  - 画面保持 1:1
+- id: MS-03
+  name: 粉蜡笔撞色
+  preview_asset: assets/style-library/previews/MS-03.png
+  summary: 柔和粉蜡笔肌理配受控撞色，保留手工温度。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 粉蜡笔插画
+  line: 圆头蜡笔感的短而稳的结构线，避免密集排线。
+  material: 轻微粉蜡笔颗粒和纸面摩擦感。
+  color: 柔和色族与一处对比色；具体颜色服从设计锁。
+  lighting: 平柔的纸面明度，不使用摄影高光。
+  background: 奶油或粉雾单色背景，肌理均匀克制。
+  forbidden:
+  - 纸张堆叠场景
+  - 彩虹式装饰
+  - 静物道具
+  - 文字和边框
+  qa:
+  - 颗粒是辅助而非主体轮廓
+  - 色彩不引入第二主体
+  - 全身留有安全边距
+- id: MS-04
+  name: 彩铅角色
+  preview_asset: assets/style-library/previews/MS-04.png
+  summary: 温柔彩铅笔触与纸面气息，细节服务角色识别。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 彩铅手绘
+  line: 自然可见但不过密的彩铅边缘线，内部只留必要结构。
+  material: 纸面纤维与叠色铅笔纹理。
+  color: 稳定色族与轻微叠色，颜色由设计锁决定。
+  lighting: 柔和纸面明暗，不模拟真实摄影。
+  background: 柔和纸色单底，无桌面和场景。
+  forbidden:
+  - 写实素描排线
+  - 解剖细节堆积
+  - 折痕和胶带
+  - 手写文字
+  qa:
+  - 笔触缩小后不变噪点
+  - 结构线连续
+  - 主体与纸色背景清楚分离
+- id: MS-05
+  name: 治愈手帐
+  preview_asset: assets/style-library/previews/MS-05.png
+  summary: 轻柔手绘、安静留白和日常纸品的陪伴感。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 手帐平面插画
+  line: 温柔圆头手绘线，线条数量少且服务结构。
+  material: 轻薄纸面与手工笔触，不模拟立体物品。
+  color: 低刺激、分区清楚的配色，服从设计锁。
+  lighting: 均匀柔光，避免戏剧投影。
+  background: 浅色单底，允许极轻纸面温度，不加入页面元素。
+  forbidden:
+  - 便签、胶带、印章
+  - 日期和标题
+  - 成组装饰符号
+  - 道具和场景
+  qa:
+  - 情绪来自角色设计锁而非装饰
+  - 背景不产生可读信息
+  - 单一全身主体清晰
+- id: MS-06
+  name: 粗线漫画
+  preview_asset: assets/style-library/previews/MS-06.png
+  summary: 粗黑圆线、明确色块和强烈动作节奏。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 粗线漫画平涂
+  line: 统一粗圆深色线，转角圆化，动作线不进入背景。
+  material: 不透明漫画墨线与平涂色块。
+  color: 大胆的受控色块，保留角色锁定的色彩关系。
+  lighting: 克制的平涂明暗，不使用滤镜阴影。
+  background: 明快单色背景，动作来自角色而非爆炸图形。
+  forbidden:
+  - 武器
+  - 爆炸和速度线
+  - 对话框与拟声词
+  - 文字和第二角色
+  qa:
+  - 粗线不遮挡设计锁结构
+  - 动作不改变骨架
+  - 全身和安全边距完整
+- id: MS-07
+  name: 立体纸雕
+  preview_asset: assets/style-library/previews/MS-07.png
+  summary: 分层裁纸、浅浮雕和纸纤维边缘带来的立体纸艺媒介。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 分层纸雕
+  line: 不依赖绘制线条，以纸片边界定义结构。
+  material: 哑光纸张、裁切边缘和克制的层间厚度。
+  color: 纸层之间形成清楚色彩关系，服从角色色彩锁。
+  lighting: 浅浮雕层间的柔和微阴影。
+  background: 干净单色纸面背景，不出现桌面。
+  forbidden:
+  - 塑料或橡胶材质
+  - 细碎纸屑
+  - 复杂场景
+  - 文字和标志
+  qa:
+  - 多层纸艺一眼可辨
+  - 层次不改动角色轮廓
+  - 无外部物件
+- id: MS-08
+  name: 极简手绘线稿
+  preview_asset: assets/style-library/previews/MS-08.png
+  summary: 白底、细黑手绘线和少量点色的产品草图感。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 极简线稿
+  line: 细而轻微抖动的黑色手绘线，保留必要结构。
+  material: 墨笔或铅笔纸面，不加入写实渲染。
+  color: 黑灰线稿与少量点色，颜色服从设计锁。
+  lighting: 不使用立体光影，以线条表达层级。
+  background: 纯白留白，不加网格和批注。
+  forbidden:
+  - 复杂填色
+  - 商业卡通光泽
+  - 箭头和标签
+  - 文字和场景
+  qa:
+  - 线条稀疏仍读出结构
+  - 设计锁轮廓连续
+  - 留白明显多于绘制区域
+- id: MS-09
+  name: 手作粘土
+  preview_asset: assets/style-library/previews/MS-09.png
+  summary: 哑光手捏体积、接缝和真实实体的手作触感。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 手捏粘土定格感
+  line: 不画外轮廓，以体积边缘和接缝分隔结构。
+  material: 哑光粘土、指痕、手捏边缘和自然接缝。
+  color: 粘土色块形成角色内部层次，服从色彩锁。
+  lighting: 柔和漫射光读出体积，不使用镜面高光。
+  background: 单色摄影棚底，不出现台面和工具。
+  forbidden:
+  - 塑料玩具反光
+  - 金属零件
+  - 复杂布景
+  - 文字和道具
+  qa:
+  - 手捏粘土表面可辨
+  - 体积不覆盖关键结构
+  - 单一全身角色
+- id: MS-10
+  name: 羊毛毡
+  preview_asset: assets/style-library/previews/MS-10.png
+  summary: 针毡纤维、绒感边缘和朴拙手工触感。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 针毡手作
+  line: 不使用绘制线条，以纤维边缘和色块接触面定义形体。
+  material: 可见短绒纤维、针刺纹理和柔软轮廓。
+  color: 天然羊毛色族与受控明暗，服从色彩锁。
+  lighting: 柔和均匀光，避免塑料质感。
+  background: 暖浅色单底，不出现工作台和工具。
+  forbidden:
+  - 光滑塑料
+  - 金属反光
+  - 根根分明的写实毛发
+  - 服装和文字
+  qa:
+  - 近看可见短绒、远看剪影清楚
+  - 纤维不吞没结构
+  - 无外部道具
+- id: MS-11
+  name: 像素游戏
+  preview_asset: assets/style-library/previews/MS-11.png
+  summary: 清晰像素格、阶梯边缘和有限调色板。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1024x1024
+  medium: 低分辨率像素画
+  line: 1–2 像素深色分隔，禁止平滑抗锯齿。
+  material: 硬边像素格，不模拟真实表面。
+  color: 有限调色板，保留设计锁中的色彩角色。
+  lighting: 用像素明暗块表达层级，无渐变光效。
+  background: 纯色或极轻像素底，不出现游戏 UI。
+  forbidden:
+  - 模糊像素
+  - 平滑曲线
+  - 血条和面板
+  - 文字与复杂场景
+  qa:
+  - 放大后每个像素格清晰
+  - 像素处理不改变骨架
+  - 主体边缘不裁切
+- id: MS-12
+  name: 拼贴印刷
+  preview_asset: assets/style-library/previews/MS-12.png
+  summary: 剪贴色块、丝网颗粒和轻微套色偏移的编辑感。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 孔版/丝网印刷拼贴
+  line: 以纸片边界和套色边缘代替精确线稿。
+  material: 纸片、油墨颗粒和轻微印刷错位。
+  color: 受控高识别印刷色，服从设计锁。
+  lighting: 平面印刷明度，不使用摄影阴影。
+  background: 单色印刷底，保持安静留白。
+  forbidden:
+  - 可读文字
+  - 照片拼贴
+  - 复杂多色
+  - 海报排版和场景
+  qa:
+  - 剪贴和印刷质感清楚
+  - 套色不破坏角色锁
+  - 背景不抢主体
+- id: MS-13
+  name: 细线手绘
+  preview_asset: assets/style-library/previews/MS-13.png
+  summary: 轻盈细线、少量淡彩和松弛手绘边缘。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 细线手绘插画
+  line: 细而自然的深色手绘线，允许轻微线宽变化。
+  material: 纸面铅笔/墨线与局部淡彩。
+  color: 黑灰线稿加克制淡彩，完全服从色彩锁。
+  lighting: 平柔纸面明度，不增加立体渲染。
+  background: 纯白或极浅单色，留白宽松。
+  forbidden:
+  - 厚重描边
+  - 写实排线
+  - 复杂服装和配件
+  - 标注和文字
+  qa:
+  - 细线连续读出轮廓
+  - 结构锁不被淡彩覆盖
+  - 四肢在安全边距内
+- id: MS-14
+  name: 软胶玩偶 / 设计玩具
+  preview_asset: assets/style-library/previews/MS-14.png
+  summary: 哑光软胶、模具分件和收藏级设计玩具表面。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 软胶设计玩具渲染
+  line: 不使用绘制描边，以模具分件边界分隔结构。
+  material: 哑光软胶、细微模具接缝和柔软体积。
+  color: 哑光色块和低至中饱和色关系，服从角色锁。
+  lighting: 柔和漫射光，避免湿亮和镜面高光。
+  background: 浅色单色摄影棚底，不出现展示台和包装。
+  forbidden:
+  - 金属、玻璃和镜面高光
+  - 包装盒和展示台
+  - 外接配件
+  - 文字和标志
+  qa:
+  - 媒介明确为软胶玩偶
+  - 分件不改变设计锁
+  - 单一全身角色完整
+- id: MS-15
+  name: 手作毛毡
+  preview_asset: assets/style-library/previews/MS-15.png
+  summary: 短绒纤维、柔软边缘和可触摸的手工毡面。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 短绒毛毡角色
+  line: 不画外轮廓，以绒面边缘和接触面表达结构。
+  material: 短绒纤维、针刺方向和朴拙毡面。
+  color: 温暖羊毛色族，明暗保持在锁定色族内。
+  lighting: 软光勾勒纤维，不使用塑料高光。
+  background: 暖浅色单色背景，不出现工作台。
+  forbidden:
+  - 光滑塑料
+  - 写实动物毛发
+  - 布料服装
+  - 文字和徽章
+  qa:
+  - 短绒媒介与 MS-10 可区分
+  - 纤维不吞没轮廓
+  - 完整单一全身
+- id: MS-16
+  name: 奇幻蓬松绘画
+  preview_asset: assets/style-library/previews/MS-16.png
+  summary: 蓬松边缘、奇幻色光与柔和绘画笔触。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 幻想绘画与柔绒笔触
+  line: 结构分界可由柔和笔触替代，但轮廓必须清楚。
+  material: 蓬松笔触、柔绒边缘和轻微空气感。
+  color: 梦幻色光与受控色族，服从角色色彩锁。
+  lighting: 柔和幻想光晕，仅塑造媒介气氛。
+  background: 低对比单色雾面底，不发展为星空或场景。
+  forbidden:
+  - 真人脸部借用
+  - 写实毛发根根分明
+  - 魔法道具和符号
+  - 文字和第二角色
+  qa:
+  - 蓬松笔触服务媒介
+  - 不覆盖设计锁的结构
+  - 全身与边距完整
+- id: MS-17
+  name: 表现力墨线
+  preview_asset: assets/style-library/previews/MS-17.png
+  summary: 粗细变化的墨线、飞白和少量受控色块。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 表现力墨线插画
+  line: 粗细有变化的深色墨线，少量飞白但保持闭合轮廓。
+  material: 墨汁、干刷和纸面吸收感。
+  color: 局部平涂或干刷色块，服从色彩锁。
+  lighting: 用墨色浓淡表达层次，不加摄影滤镜。
+  background: 浅色单底或克制纸色底。
+  forbidden:
+  - 对话框和拟声词
+  - 武器和爆炸
+  - 密集排线
+  - 文字和裁切特写
+  qa:
+  - 笔触不遮挡身份结构
+  - 表现力来自线条而非背景符号
+  - 全身安全边距完整
+- id: MS-18
+  name: 绘本水彩
+  preview_asset: assets/style-library/previews/MS-18.png
+  summary: 温柔墨线、透明晕染和儿童绘本的纸面叙事感。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 绘本水彩
+  line: 自然深色水彩或墨笔外缘，松弛但连续。
+  material: 透明水彩、纸面吸水和轻微晕染。
+  color: 柔和透明色层，服从设计锁中的色彩关系。
+  lighting: 纸面均匀明度，不用强体积光。
+  background: 浅色单底或极轻洗色，不加入故事地点。
+  forbidden:
+  - 多角色场景
+  - 复杂风景
+  - 标题和对白
+  - 水印和签名
+  qa:
+  - 晕染不遮住结构锁
+  - 全身和成对特征清晰
+  - 背景保持克制
+- id: MS-19
+  name: 纸感块面绘画
+  preview_asset: assets/style-library/previews/MS-19.png
+  summary: 大块哑光笔触、纸面颗粒和鲜明平面关系。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 纸感块面绘画
+  line: 以块面交界和少量结构线组织画面。
+  material: 哑光刷痕、纸面颗粒和手工边缘。
+  color: 饱和平面色块与同族颗粒，服从角色色彩锁。
+  lighting: 平面明度关系，不模拟写实光泽。
+  background: 单色暖纸底，颗粒均匀克制。
+  forbidden:
+  - 照片拼贴
+  - 过多颜色和渐变
+  - 海报排版
+  - 文字和边框
+  qa:
+  - 远看先读到完整角色块面
+  - 颗粒不覆盖轮廓
+  - 无场景物件
+- id: MS-20
+  name: 经典手绘动画
+  preview_asset: assets/style-library/previews/MS-20.png
+  summary: 手绘 cel 平涂、弹性线条和夸张动画表演感。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 传统二维 cel 动画
+  line: 清晰连续的深色手绘轮廓，线宽稳定。
+  material: 不透明 cel 色块与纸面手绘边缘。
+  color: 明快平涂色，颜色服从设计锁。
+  lighting: 简洁 cel 明暗，不使用写实光照。
+  background: 单一温暖浅色底，无故事场景。
+  forbidden:
+  - 具体工作室或电影复刻
+  - 真人肖像感
+  - 复杂服装和道具
+  - 文字和水印
+  qa:
+  - 二维 cel 媒介一眼可辨
+  - 动画表演不重设计骨架
+  - 单一全身角色
+- id: MS-21
+  name: 柔和 3D 家庭动画
+  preview_asset: assets/style-library/previews/MS-21.png
+  summary: 柔和体积、漫射光和干净的家庭动画渲染。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 柔和 3D 角色渲染
+  line: 不使用绘制外轮廓，以体积边缘和部件交界分隔。
+  material: 柔软哑光表面，不模拟金属或玻璃。
+  color: 干净的体积色彩，服从设计锁。
+  lighting: 柔和漫射光与轻微环境遮蔽。
+  background: 均匀浅色单背景，不出现摄影棚布景。
+  forbidden:
+  - 具体电影或工作室复刻
+  - 真人肖像感
+  - 玩具高光
+  - 服装、道具和文字
+  qa:
+  - 3D 体积清楚
+  - 光影不改变身份轮廓
+  - 无第二主体和场景物件
+- id: MS-22
+  name: 手绘奇幻动画
+  preview_asset: assets/style-library/previews/MS-22.png
+  summary: 自然手绘线、水彩空气感与诗意奇幻媒介。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 手绘幻想动画
+  line: 自然深色墨线或铅笔线，结构少而连续。
+  material: 淡彩、水彩洗色和纸面笔触。
+  color: 低刺激自然色族，服从设计锁。
+  lighting: 轻柔空气光，不加入魔法光效。
+  background: 浅色单底或极轻洗色，不发展为景观。
+  forbidden:
+  - 具体影片或角色复刻
+  - 复杂风景和魔法符号
+  - 服装、道具和第二角色
+  - 文字和水印
+  qa:
+  - 手绘幻想媒介清楚
+  - 洗色不盖住身份结构
+  - 角色全身完整
+- id: MS-23
+  name: 中国传统彩绘动画
+  preview_asset: assets/style-library/previews/MS-23.png
+  summary: 白描线条、矿物色平涂和适度装饰性的传统彩绘媒介。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 传统彩绘动画
+  line: 精确、连续、有节奏的白描或工笔式线条。
+  material: 矿物色平涂与克制纸面质感。
+  color: 受控矿物色关系，服从角色色彩锁。
+  lighting: 平面彩绘明度，不使用现代 3D 高光。
+  background: 象牙色单底或极轻纸面洗色。
+  forbidden:
+  - 具体电影、角色或镜头复刻
+  - 法器和外接饰物
+  - 山水场景
+  - 文字和印章
+  qa:
+  - 传统彩绘媒介清楚
+  - 装饰属于角色本体且不改骨架
+  - 全身留安全边距
+- id: MS-24
+  name: 二维民间剪纸
+  preview_asset: assets/style-library/previews/MS-24.png
+  summary: 薄纸平面、镂空纹样和节奏化剪纸边缘。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 二维民间剪纸
+  line: 不绘制立体描边，以剪纸边界和镂空孔洞定义结构。
+  material: 薄纸、平面刀口和均匀纸纤维。
+  color: 平面叠合色块，服从设计锁。
+  lighting: 无浮雕阴影，保持二维平面。
+  background: 单一浅色纸面，不出现剪刀和窗花样本。
+  forbidden:
+  - 立体纸雕
+  - 厚度阴影
+  - 复杂多层场景
+  - 文字和标志
+  qa:
+  - 二维剪纸一眼可辨
+  - 镂空不切断身份轮廓
+  - 角色不接触画布边缘
+- id: MS-25
+  name: 绒宝参考：高饱和绒毛 3D
+  entry_type: rendering_reference_extraction
+  preview_asset: assets/style-library/previews/MS-25.png
+  preview_source:
+    type: user_authorized_style_reference
+    path: E:/projectHome/ian-xiaohei-illustrations/assets/rongbao.webp
+    method: 只拆解短密绒毛、饱和色、暖棚拍光和奶油背景；预览使用完全不同的原创修长鳞羽兽。
+    authorization: 用户指定用于提取渲染特征，不授权复制角色身份
+  summary: 短密微绒毛、高饱和玩具色和温暖棚拍光；不继承绒宝身份。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 高饱和纤维绒毛 3D 角色渲染。
+  line: 不画轮廓线，以清楚的绒毛边缘和体积明暗分离身体结构。
+  material: 主体覆盖短密微绒毛，局部允许稍长纤维或柔软鳞羽，但保持干净玩具质感。
+  color: 一个高饱和主色配少量受控辅色；颜色服务已确认角色，不固定黄色与青绿色。
+  lighting: 温暖柔和的棚拍漫射光，轻微轮廓光与柔软接触阴影。
+  background: 干净奶油色或浅暖色渐变背景，无场景元素。
+  identity_exclusion: 不得复制绒宝的黄色圆团、叶片、巨型玻璃眼、橙色鸟足、脸部关系或整体轮廓。
+  forbidden:
+  - 绒宝身份或近似角色
+  - 黄色圆团加叶片
+  - 自动巨眼幼态化
+  - 外部道具
+  - 文字、标志和第二角色
+  qa:
+  - 短密绒毛与暖棚拍光一眼可辨
+  - 主体身份完全来自 design-spec
+  - 预览和输出均不是绒宝变体
+- id: MS-26
+  name: 牙仔参考：极简怪趣墨线
+  entry_type: rendering_reference_extraction
+  preview_asset: assets/style-library/previews/MS-26.png
+  preview_source:
+    type: user_authorized_style_reference
+    path: E:/projectHome/ian-xiaohei-illustrations/assets/yazai.webp
+    method: 只拆解粗细不均黑墨线、稀疏黑块、奶油纸面、克制表情和怪趣节奏；预览使用完全不同的原创独眼长颈鸟。
+    authorization: 用户指定用于提取渲染特征，不授权复制角色身份
+  summary: 粗细不均的极简黑墨线、稀疏黑块和冷幽默表情；不继承牙仔身份。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 极简手绘黑墨线角色插画。
+  line: 有手感的粗细不均黑线，略带抖动和干笔断续；少量结构线保持松弛。
+  material: 温暖奶油色纸面，保留轻微纸纹与手绘不完美。
+  color: 黑白为主，只允许极少低饱和点色；大面积黑块必须克制。
+  lighting: 二维平面明度，不做体积渲染和真实投影。
+  background: 干净奶油纸色，只保留极短落地线，不加入场景。
+  identity_exclusion: 不得复制牙仔的猫形、三角耳、胡须、龅牙、卷尾、马甲、围裙、脸部关系或整体轮廓。
+  forbidden:
+  - 牙仔身份或近似角色
+  - 猫耳猫尾和龅牙组合
+  - 马甲围裙
+  - 复杂场景
+  - 文字、标签和第二角色
+  qa:
+  - 怪趣墨线与奶油纸面一眼可辨
+  - 主体身份完全来自 design-spec
+  - 预览和输出均不是牙仔变体
+- id: MS-27
+  name: 日系幻想游戏
+  preview_asset: assets/style-library/previews/MS-27.png
+  summary: 精致线稿、身体固有纹样与受控渐变的幻想游戏媒介。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 日系幻想游戏角色渲染
+  line: 精细连续的深色角色线稿，局部线宽服务层次。
+  material: 干净数字绘制与克制的表面光泽。
+  color: 宝石感平涂与受控渐变，颜色服从锁。
+  lighting: 柔和边缘光与内在明度变化，不引入装备光效。
+  background: 浅薰衣草灰或低饱和单色底。
+  forbidden:
+  - 复制具体游戏角色、服装、武器和标志
+  - 人类服装体系
+  - 符文和魔法粒子
+  - 复杂背景和文字
+  qa:
+  - 幻想游戏媒介清楚
+  - 细节不覆盖身份锁
+  - 识别点来自角色本体
+- id: MS-28
+  name: 木偶风格
+  preview_asset: assets/style-library/previews/MS-28.png
+  summary: 木雕体块、木纹彩绘和内置木偶关节的手作媒介。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 木雕木偶渲染
+  line: 不使用平面描边，以木雕边缘和部件接缝分隔。
+  material: 蜂蜜木色、木纹、雕刻面和哑光彩绘。
+  color: 彩绘色属于角色本体，服从色彩锁。
+  lighting: 温暖漫射光读出木纹与雕刻体积。
+  background: 奶油色单色工作室底，不出现舞台和工具。
+  forbidden:
+  - 提线和操纵杆
+  - 舞台和底座
+  - 布料服装和饰品
+  - 文字和标志
+  qa:
+  - 木雕和木纹媒介明确
+  - 关节属于本体结构
+  - 全身无外接物件
+- id: MS-29
+  name: 乐高积木风格
+  preview_asset: assets/style-library/previews/MS-29.png
+  summary: 模块化积木颗粒、塑料色块和清楚接缝的拼装媒介。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 模块化积木渲染
+  line: 不依赖手绘描边，以积木接缝和颗粒边缘分隔。
+  material: 哑光至半哑光彩色塑料积木。
+  color: 清晰塑料色块，服从角色色彩锁，不添加品牌图案。
+  lighting: 均匀柔光读出颗粒体积，不使用包装棚拍。
+  background: 浅色单色背景，不出现散落积木。
+  forbidden:
+  - 复制品牌标志和套装
+  - 具体授权角色
+  - 车辆和工具
+  - 文字、包装和第二主体
+  qa:
+  - 积木颗粒和模块接缝清楚
+  - 组件属于单一角色
+  - 骨架不被拼装改变
+- id: MS-30
+  name: 布偶风格
+  preview_asset: assets/style-library/previews/MS-30.png
+  summary: 布料织纹、填充体积、缝线和手工拼接的软质媒介。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 填充布偶渲染
+  line: 不使用绘制外轮廓，以缝线、布片边界和填充鼓起表达结构。
+  material: 织物纤维、柔软填充、手工缝线和布片接缝。
+  color: 低至中饱和布料色块，服从角色色彩锁。
+  lighting: 均匀柔光，强调织物体积，不用塑料高光。
+  background: 低对比单色背景，不出现操偶者和工作台。
+  forbidden:
+  - 现有布偶或影视角色复刻
+  - 人手、提线和舞台
+  - 塑料、木雕和金属
+  - 文字和外部道具
+  qa:
+  - 织纹、填充和缝线一眼可辨
+  - 缝线属于本体
+  - 单一完整全身角色
+- id: MS-31
+  name: 国风潮绘
+  preview_asset: assets/style-library/previews/MS-31.png
+  summary: 现代高饱和国风插画、平涂色块和装饰性笔触，适合社交传播。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 现代国风潮流插画
+  line: 清楚有力的墨线或色块边缘，局部保留装饰性笔触。
+  material: 哑光数字绘画与轻微纸面颗粒，不模拟真实材质。
+  color: 高饱和主色配少量传统色调点缀，颜色服从角色色彩锁。
+  lighting: 平面明度为主，使用克制的边缘高光突出主体。
+  background: 低干扰的单色或轻微纸感背景，不加入传统场景。
+  forbidden:
+  - 复制具体传统纹样或瑞兽
+  - 古建筑和复杂场景
+  - 文字、印章和品牌标志
+  - 改变角色结构
+  qa:
+  - 现代国风媒介一眼可辨
+  - 装饰笔触不覆盖角色识别点
+  - 主体保持完整且不裁切
+- id: MS-32
+  name: 盲盒棚拍
+  preview_asset: assets/style-library/previews/MS-32.png
+  summary: 潮玩公仔表面、柔和摄影棚光和产品展示质感，突出收藏感。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 潮玩公仔产品渲染
+  line: 不使用绘制描边，以干净的分件边界和轮廓高光分层。
+  material: 细腻哑光或半哑光软胶表面，保留克制的模具分件感。
+  color: 清晰的潮玩色块，颜色服从角色色彩锁，不引入品牌图案。
+  lighting: 柔和三点棚拍光与轻微接触阴影，突出体积但不改变结构。
+  background: 干净浅色摄影棚底，不出现包装、底座或展台。
+  forbidden:
+  - 包装盒、底座和道具
+  - 复制具体潮玩品牌或角色
+  - 过度镜面高光
+  - 改变角色体型和比例
+  qa:
+  - 潮玩公仔媒介清楚
+  - 光影只服务体积和材质
+  - 单一完整全身主体
+- id: MS-33
+  name: 奶油软萌 3D
+  preview_asset: assets/style-library/previews/MS-33.png
+  summary: 低对比奶油色、柔和漫射光和干净圆润的 3D 表面。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 奶油色柔和 3D 渲染
+  line: 不使用明显描边，以柔和边缘和清楚的体积交界表达结构。
+  material: 细腻哑光或丝绒感表面，保持干净无噪点。
+  color: 低对比奶油色与柔和糖果色，颜色服从角色色彩锁。
+  lighting: 大面积柔和漫射光、轻微环境光和软阴影。
+  background: 奶油色单色背景，与主体保持足够明度分离。
+  forbidden:
+  - 高对比硬光
+  - 玻璃和金属质感
+  - 复杂场景和道具
+  - 用圆润渲染改写角色结构
+  qa:
+  - 柔和 3D 质感明确
+  - 主体轮廓和结构仍然清楚
+  - 无多余角色或装饰物
+- id: MS-34
+  name: 表情包贴纸
+  preview_asset: assets/style-library/previews/MS-34.png
+  summary: 高识别粗线、扁平色块和轻微贴纸边界，适合社交媒体传播。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 社交媒体贴纸插画
+  line: 粗而稳定的圆端轮廓线，保证缩小后仍有清楚识别。
+  material: 干净平涂与轻微纸贴边缘，不模拟真实纸张堆叠。
+  color: 高对比明快色块，颜色服从角色色彩锁。
+  lighting: 二维平面明度，不使用真实投影和复杂高光。
+  background: 纯色或低干扰背景，可有统一贴纸外沿但不加场景。
+  forbidden:
+  - 文字、对话框和表情包文案
+  - 第二角色
+  - 复杂背景和道具
+  - 用贴纸边界遮盖结构错误
+  qa:
+  - 缩小后轮廓和表情仍清楚
+  - 贴纸边界不改变主体结构
+  - 主体完整且无裁切
+- id: MS-35
+  name: 高饱和短视频
+  preview_asset: assets/style-library/previews/MS-35.png
+  summary: 强色彩对比、清晰边缘和明亮主体，优先保证缩略图识别。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 高饱和数字内容视觉
+  line: 清晰稳定的轮廓线或高对比边缘，避免细节淹没主体。
+  material: 干净数字平涂与少量受控高光，服务屏幕阅读。
+  color: 高饱和互补或邻近色对比，保留角色色彩锁中的主色。
+  lighting: 明亮正面光与简洁边缘光，强化缩略图层级。
+  background: 高对比纯色或简洁渐变底，不加入复杂场景。
+  forbidden:
+  - 信息图文字和标题
+  - 过多发光特效
+  - 复杂场景与道具
+  - 用颜色改变角色身份
+  qa:
+  - 缩略图尺寸下主体仍突出
+  - 色彩层级清楚
+  - 高饱和不牺牲结构可读性
+- id: MS-36
+  name: 赛博国潮
+  preview_asset: assets/style-library/previews/MS-36.png
+  summary: 青红或紫蓝霓虹、数字光效和现代国潮氛围，适合科技与年轻内容。
+  applicable_aspect_ratios:
+  - '1:1'
+  recommended_dimensions: 1536x1536
+  medium: 现代赛博国潮数字插画
+  line: 清楚的数字轮廓线与少量发光边缘，层级保持简洁。
+  material: 哑光数字表面配局部霓虹反射，不模拟复杂机械材质。
+  color: 青红或紫蓝高对比霓虹，具体颜色服从角色色彩锁。
+  lighting: 受控霓虹边缘光和局部色光，不让光效覆盖主体。
+  background: 简洁深色或低对比渐变底，不加入城市、设备或科技场景。
+  forbidden:
+  - 复杂科技道具和 HUD
+  - 赛博城市背景
+  - 文字、代码和品牌标志
+  - 用光效改变角色轮廓
+  qa:
+  - 赛博国潮媒介明确
+  - 霓虹光效克制且不遮挡识别点
+  - 单一完整全身主体
+- id: MS-37
+  name: 简笔涂鸦
+  preview_asset: assets/style-library/previews/MS-37.png
+  summary: 粗而柔软的黑色手绘线、圆润大头和极简五官，配以少量低饱和点色。
+  applicable_aspect_ratios: ['1:1']
+  recommended_dimensions: 1536x1536
+  medium: 粗颗粒简笔涂鸦插画
+  line: 粗而柔软的黑线，圆端、轻微抖动和有限断笔。
+  material: 白色纸面与蜡笔/马克笔颗粒，不做光滑矢量面。
+  color: 黑线、肤色、粉色腮红和一个低饱和点缀色。
+  lighting: 二维平面明度，不使用写实光影。
+  background: 大面积白色或奶油留白，无场景物件。
+  forbidden: [写实人体, 复杂阴影, 精致动漫五官, 文字和水印]
+  qa: [五官保持点或短线的极简程度, 手绘不规则线条清楚, 单一完整全身角色]
+- id: MS-38
+  name: 清透扁平肖像
+  preview_asset: assets/style-library/previews/MS-38.png
+  summary: 干净大色块、夸张黑色椭圆眼和少量平面明暗的现代扁平人物。
+  applicable_aspect_ratios: ['1:1']
+  recommended_dimensions: 1536x1536
+  medium: 清透数字扁平插画
+  line: 尽量无轮廓；必要时用稳定细线。
+  material: 不透明干净色块，不模拟真实皮肤或三维材质。
+  color: 两到四个主色的大色块关系，人物与纯色背景清晰分离。
+  lighting: 每个区域最多两级硬边明暗，无渐变。
+  background: 单一浅蓝绿或用户品牌色纯色背景。
+  forbidden: [写实皮肤, 细密发丝, 三维渲染, 常规精致动漫脸, 渐变和文字]
+  qa: [头发由连贯大形状构成, 平面卡通而非半写实, 单一完整全身角色]
+- id: MS-39
+  name: 粉蜡笔撞色肖像
+  preview_asset: assets/style-library/previews/MS-39.png
+  summary: 厚重粉蜡笔/油画棒笔触、圆形色块眼睛和高饱和撞色的人物表达。
+  applicable_aspect_ratios: ['1:1']
+  recommended_dimensions: 1536x1536
+  medium: 粉蜡笔与油画棒人物插画
+  line: 粗大厚重的笔触直接塑形，不另加精细写实线稿。
+  material: 可见干刷、断裂、涂抹和纸面摩擦的厚重颜料颗粒。
+  color: 高饱和主色配少量撞色，背景保留白色或奶油留白。
+  lighting: 平面色块关系，不使用摄影高光。
+  background: 白色纸面，只有极少与调色板一致的抽象色痕。
+  forbidden: [真实皮肤和发丝, 写实眼睛, 平滑数字渐变, 半写实肖像, 文字和水印]
+  qa: [每个区域由真实笔触而非滤镜构成, 圆形色块眼睛清楚, 单一完整全身角色]
+- id: MS-40
+  name: 彩铅换装小人
+  preview_asset: assets/style-library/previews/MS-40.png
+  summary: 柔灰彩铅轮廓、纸张纤维和低饱和糖果色，完整展示服装鞋袜与配饰。
+  applicable_aspect_ratios: ['1:1']
+  recommended_dimensions: 1536x1536
+  medium: 彩铅角色插画
+  line: 柔和灰色彩铅轮廓，避免坚硬纯黑矢量边。
+  material: 纸张纤维、毛茸颗粒和轻微叠色铅笔纹理。
+  color: 两到三种低饱和糖果色，服从角色的服装配色。
+  lighting: 柔和纸面明暗，不模拟时装摄影。
+  background: 干净浅纸色，无场景或文字。
+  forbidden: [写实修长比例, 光滑三维渲染, 纯黑硬边, 拥挤场景, 文字和水印]
+  qa: [头顶到鞋底完整出现, 服装鞋袜和配饰可读, 彩铅与纸面质感清楚]
+- id: MS-41
+  name: 治愈手帐小剧场
+  preview_asset: assets/style-library/previews/MS-41.png
+  summary: 松弛细线、淡腮红、克制自然色和大留白的陪伴感人物插画。
+  applicable_aspect_ratios: ['1:1']
+  recommended_dimensions: 1536x1536
+  medium: 治愈手帐手绘插画
+  line: 深色细手绘线，轻微不均匀且线条数量少。
+  material: 温暖纸面和少量手绘颗粒，不模拟商业吉祥物光泽。
+  color: 两到四种克制自然色或主题色，留白占画面大部分。
+  lighting: 平面均匀明度，不使用戏剧投影。
+  background: 浅色留白；最多一个服务角色的微型日常元素。
+  forbidden: [常规Q版大眼, 写实光影, 道具堆积, 复杂电影场景, 文字和水印]
+  qa: [角色主锚点清楚, 微型元素不抢主体, 手帐线条和留白明确]
+- id: MS-42
+  name: 粗线撞色漫画
+  preview_asset: assets/style-library/previews/MS-42.png
+  summary: 极粗统一黑描边、图形化五官和高饱和纯色背景的强记忆漫画人物。
+  applicable_aspect_ratios: ['1:1']
+  recommended_dimensions: 1536x1536
+  medium: 粗线撞色漫画平涂
+  line: 极粗统一黑色轮廓，局部保留轻微手绘不规则感。
+  material: 不透明平涂色块与少量纸面颗粒，不做三维反光。
+  color: 一块高饱和纯色背景与高对比人物色块，点缀不超过两种。
+  lighting: 二维平面明度，不用写实投影。
+  background: 单一高饱和纯色，无对话框、拟声词或场景。
+  forbidden: [细密写实五官, 柔和渐变, 复杂背景, 对话框和文字, 水印]
+  qa: [粗黑描边和图形化表情一眼可辨, 缩小后轮廓清楚, 单一完整全身角色]

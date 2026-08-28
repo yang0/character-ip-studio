@@ -1,0 +1,326 @@
+schema_version: "2.0"
+title: "Character IP Studio transferable person-form library"
+description: >-
+  本图库定义 24 种专业人物 IP 外形与体态语言 (PG-01 ~ PG-24)。条目只提供可迁移的
+  人体头身比例、体态轮廓、体块分布与夸张法则，不限定具体人物身份或人种。
+  用户输入的面部特征、发型、性别、职业与人设始终作为 Identity Lock 优先保留：
+  例如输入一个程序员真人自拍、选择 PG-01 时，提取其黑框眼镜、发型呆毛与连帽衫，
+  映射到 2 头身超大头与圆萌体态上，输出极具辨识度的 Q 版程序员盲盒 IP。
+preview_contract:
+  medium: "中性灰度造型素描"
+  purpose: "只展示可迁移的人物造型结构与头身比，不代表最终角色身份或色彩材质"
+  forbidden: ["固定角色身份", "彩色渲染风格", "文字", "复杂场景", "第二主体"]
+  human_subject_rule: "每张预览必须是原创完整人类角色，不能用动物、怪物或无脸人偶替代人体结构。"
+  diversity_contract: "全库按 references/library-preview-diversity.md 分配不同人物锚点；预览多样性不改变 PG 条目本身的比例和体态定义。"
+person_forms:
+  - id: "PG-01"
+    name: "Q版二头身盲盒体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-01.png"
+    head_ratio: "2.0 头身"
+    archetype_family: "chibi_blindbox"
+    summary: "2.0头身超大头、圆滚小身躯、微缩手足、低重心，潮玩盲盒感强。"
+    example_character: "Q版潮玩少年"
+    example_is_identity: false
+    exaggeration_targets: ["头部与面部比例", "圆滚身躯体块", "微缩圆润手足"]
+    transfer_features: ["头部占身长约 50%", "圆弧肩颈过渡", "短粗四肢", "大眼奶萌表情面"]
+    transfer_rule: "将主体的发型、五官特征、标志配饰等比例缩小躯干后移植到大头圆身比例上，保持极强萌感。"
+    avoid: ["画成写实成人身材", "五官过于尖锐硬朗", "四肢过于纤长"]
+
+  - id: "PG-02"
+    name: "三头身街头潮玩体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-02.png"
+    head_ratio: "3.0 头身"
+    archetype_family: "street_vinyl"
+    summary: "3.0头身适度大头、短躯干、强化球鞋与宽大掌形，街头潮酷感强。"
+    example_character: "街头滑板少年"
+    example_is_identity: false
+    exaggeration_targets: ["潮鞋与手掌体量", "宽大连帽廓形", "利落街头站姿"]
+    transfer_features: ["头部占身长约 33%", "宽厚脚部与手部体块", "微宽肩窄腰", "自信微拽神态"]
+    transfer_rule: "提取主体的穿搭与发型，放大球鞋与手部体块，呈现 3 头身街头潮玩手办比例。"
+    avoid: ["四肢过于细弱", "姿态呆板站立", "失去街头潮酷感"]
+
+  - id: "PG-03"
+    name: "四头身温润绘本插画体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-03.png"
+    head_ratio: "4.0 头身"
+    archetype_family: "storybook_cozy"
+    summary: "4.0头身柔和圆润线条、适中头身、长衫短腿、温和亲切体态。"
+    example_character: "温润咖啡师"
+    example_is_identity: false
+    exaggeration_targets: ["柔和圆润轮廓", "温和微弯体态", "亲和微笑表情"]
+    transfer_features: ["头部占身长约 25%", "微长宽松上衣", "短圆四肢", "温暖治愈气场"]
+    transfer_rule: "把主体的面部特征与职业特征融入柔和平稳的 4 头身线条中，强化温度感。"
+    avoid: ["生硬棱角线条", "侵略性夸张姿态", "过度三维复杂细节"]
+
+  - id: "PG-04"
+    name: "五头身欧美动画活力体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-04.png"
+    head_ratio: "5.0 头身"
+    archetype_family: "animated_dynamic"
+    summary: "5.0头身倒三角/梨形活力轮廓、富有张力动态与戏剧性肢体节奏。"
+    example_character: "机智极客探索者"
+    example_is_identity: false
+    exaggeration_targets: ["戏剧化肢体动作", "灵动面部表情", "清晰躯干重心"]
+    transfer_features: ["头部占身长约 20%", "上宽下窄或梨形动态骨架", "修长有弹性的四肢", "丰富表情面"]
+    transfer_rule: "将主体的性格特质放大为美式动画主角风格的动态轮廓与生动表情。"
+    avoid: ["僵硬直线体态", "表情呆滞", "比例过于写实平淡"]
+
+  - id: "PG-05"
+    name: "六头身日漫轻拟人体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-05.png"
+    head_ratio: "6.0 头身"
+    archetype_family: "anime_standard"
+    summary: "6.0头身清秀少年/少女骨架、轻盈关节、动漫美型二次元结构。"
+    example_character: "二次元美型少年"
+    example_is_identity: false
+    exaggeration_targets: ["精致发丝剪影", "美型五官与眼神", "清秀纤细身形"]
+    transfer_features: ["头部占身长约 16.6%", "纤细脖颈与肩膀", "修长笔直四肢", "动漫高光眼神"]
+    transfer_rule: "将真人或原设特征提炼为日系动漫美型人物线稿与清透体态。"
+    avoid: ["粗笨体块", "写实肌肉阴影", "过多复杂写实褶皱"]
+
+  - id: "PG-06"
+    name: "七头身韩漫美型时尚体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-06.png"
+    head_ratio: "7.0~7.5 头身"
+    archetype_family: "webtoon_chic"
+    summary: "7.0~7.5头身，高挑九头身视觉感、大长腿、高冷时尚杂志模特剪影。"
+    example_character: "时尚高冷主理人"
+    example_is_identity: false
+    exaggeration_targets: ["修长双腿比例", "利落高冷下颌线", "时装大片级剪影"]
+    transfer_features: ["极佳头身比", "平直宽肩与纤细腰线", "超长流线双腿", "清冷高级神态"]
+    transfer_rule: "把主体的面容特质映射到韩漫高冷都市精英/超模骨架上，强调腿部与服装线条。"
+    avoid: ["短腿粗颈", "幼态圆脸", "过于杂乱的碎线"]
+
+  - id: "PG-07"
+    name: "倒三角壮硕力量体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-07.png"
+    head_ratio: "5.5~6.0 头身"
+    archetype_family: "heroic_wedge"
+    summary: "宽肩厚胸、倒三角躯干、强壮臂膀、粗稳下盘、安全可靠守护感。"
+    example_character: "重甲守护者"
+    example_is_identity: false
+    exaggeration_targets: ["肩胸背厚度", "粗壮手臂与腕部", "坚毅稳健站姿"]
+    transfer_features: ["小头配巨幅宽肩", "倒三角躯干重心", "粗壮支撑双腿", "坚毅稳重神情"]
+    transfer_rule: "将主体特征置入强壮肌肉或防护体块中，展现力量感与守护气质。"
+    avoid: ["弱小溜肩", "轻浮动态", "腿部过于纤细支撑不稳"]
+
+  - id: "PG-08"
+    name: "现代极简几何体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-08.png"
+    head_ratio: "3.5~4.5 头身"
+    archetype_family: "minimalist_geometric"
+    summary: "柱状/圆角几何体块、省略颈部、现代扁平图形感与科技感。"
+    example_character: "SaaS极简工程师"
+    example_is_identity: false
+    exaggeration_targets: ["几何简化体块", "清晰色彩大色块", "极简抽象肢体"]
+    transfer_features: ["圆柱形或胶囊型身躯", "简化关节与手指", "几何抽象发型", "现代图形构成"]
+    transfer_rule: "把主体的五官与配饰极简化为几何符号，与大色块几何身体完美融合。"
+    avoid: ["复杂写实肌肉", "过细的素描排线", "琐碎零散细节"]
+
+  - id: "PG-09"
+    name: "梨形亲和微胖体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-09.png"
+    head_ratio: "3.0~3.5 头身"
+    archetype_family: "pear_cozy"
+    summary: "圆润下半身、软糯肚肚、溜肩与短臂、极度亲和憨厚治愈。"
+    example_character: "亲和美食家大叔"
+    example_is_identity: false
+    exaggeration_targets: ["圆润腹部与臀部", "肉肉双颊与双下巴", "短圆双手双手"]
+    transfer_features: ["梨形低重心", "软糯圆融轮廓", "亲和温暖笑容", "憨态可掬站姿"]
+    transfer_rule: "提取主体的面部特征，赋予圆润软糯的微胖体态与温暖笑容。"
+    avoid: ["锐利尖角", "骨感骨骼", "冷酷攻击性神态"]
+
+  - id: "PG-10"
+    name: "竹竿细长极客体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-10.png"
+    head_ratio: "5.5~6.5 头身"
+    archetype_family: "lanky_geek"
+    summary: "细长四肢、微驼背或松弛长颈、高重心、神经质智慧感。"
+    example_character: "天才黑客极客"
+    example_is_identity: false
+    exaggeration_targets: ["细长手臂与指节", "微前倾脖颈与松弛肩线", "高个细长剪影"]
+    transfer_features: ["竹竿般瘦长体态", "大眼镜与蓬松乱发", "微驼背专注姿态", "修长手部骨节"]
+    transfer_rule: "将主体的智慧气质与极客属性投射到高瘦修长、略带神经质的体态中。"
+    avoid: ["肌肉膨胀", "端正军姿", "圆润大胖脸"]
+
+  - id: "PG-11"
+    name: "小头长身高级模特体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-11.png"
+    head_ratio: "8.0~8.5 头身"
+    archetype_family: "haute_couture"
+    summary: "极小头围、夸张超长双腿与流线身形、冷峻高级时装感。"
+    example_character: "先锋时装设计师"
+    example_is_identity: false
+    exaggeration_targets: ["超长流线双腿", "极致小头围对比", "冷峻极简姿态"]
+    transfer_features: ["8头身以上夸张比例", "平胸细腰流线体", "冷淡疏离眼神", "雕塑感硬挺轮廓"]
+    transfer_rule: "将主体面孔抽象为极简高级面部，搭载极长流线的超模剪影。"
+    avoid: ["幼态萌感", "臃肿圆润", "繁复俗套装饰"]
+
+  - id: "PG-12"
+    name: "大头长腿萌酷少女体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-12.png"
+    head_ratio: "4.5~5.0 头身"
+    archetype_family: "idol_dynamic"
+    summary: "大眼萌脸配修长双腿、反差轻盈感与偶像灵动感。"
+    example_character: "虚拟偶像主唱"
+    example_is_identity: false
+    exaggeration_targets: ["灵动大眼与精致下巴", "修长双腿与厚底鞋", "活力俏皮姿态"]
+    transfer_features: ["大头与长腿的反差比例", "蓬松灵动双马尾/短发", "轻盈跳跃或叉腰站姿", "甜酷表情"]
+    transfer_rule: "把主体的面容转化为甜酷少女面孔，结合修长大长腿与灵动舞台感姿态。"
+    avoid: ["沉重笨拙下盘", "老态皱纹", "过于严肃沉闷"]
+
+  - id: "PG-13"
+    name: "机能装甲厚重体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-13.png"
+    head_ratio: "5.5~6.0 头身"
+    archetype_family: "techwear_exoskeleton"
+    summary: "超大廓形外套、厚重战术靴、硬朗体块与工装绑带结构。"
+    example_character: "赛博机能探索者"
+    example_is_identity: false
+    exaggeration_targets: ["机能外套廓形体量", "战术靴厚底重下盘", "多层绑带与口袋分割"]
+    transfer_features: ["厚重外壳与内敛躯干对比", "赛博机能剪影", "硬朗防风领口", "冷酷沉稳姿态"]
+    transfer_rule: "将主体的面部与发型置于层叠机能装甲廓形中，展现赛博末世探险质感。"
+    avoid: ["轻薄无体量感", "古典花哨长袍", "软绵无力姿态"]
+
+  - id: "PG-14"
+    name: "国风仙逸修长体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-14.png"
+    head_ratio: "6.5~7.0 头身"
+    archetype_family: "hanfu_ethereal"
+    summary: "宽袍大袖、流动衣褶线条、修长端庄仪态与东方气韵。"
+    example_character: "新中式文人雅士"
+    example_is_identity: false
+    exaggeration_targets: ["流动水墨感衣褶", "修长飘逸身姿", "温润内敛东方面容"]
+    transfer_features: ["修长挺拔身形", "宽大垂坠衣袖与下摆", "东方丹凤眼/内双美感", "气定神闲姿态"]
+    transfer_rule: "提取主体的东方神韵，融入宽大飘逸汉服/新中式长衫线条与修长体态。"
+    avoid: ["西洋紧身机能", "夸张暴躁表情", "过于笨重方块感"]
+
+  - id: "PG-15"
+    name: "奶凶反差小霸王"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-15.png"
+    head_ratio: "2.5 头身"
+    archetype_family: "feisty_petite"
+    summary: "2.5头身小体量却有凌厉眼神、霸道站姿、反差萌十足。"
+    example_character: "傲娇小主理人"
+    example_is_identity: false
+    exaggeration_targets: ["凌厉剑眉与微撇嘴角", "小短手叉腰或抱胸", "反差气场"]
+    transfer_features: ["短圆小身躯", "嚣张或傲娇面部表情", "霸气大步或叉腰", "小小体量大大气场"]
+    transfer_rule: "把主体的严肃/高冷特征压缩进 2.5 头身小体量中，制造极具反差的傲娇奶凶感。"
+    avoid: ["老实憨厚傻笑", "成熟大长腿", "平庸无性格"]
+
+  - id: "PG-16"
+    name: "极简豆豆眼呆萌体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-16.png"
+    head_ratio: "2.5~3.0 头身"
+    archetype_family: "dot_eye_cute"
+    summary: "极简两个黑点眼、无鼻/极简线嘴、圆润无棱角、自嘲搞笑。"
+    example_character: "呆萌打工人"
+    example_is_identity: false
+    exaggeration_targets: ["极简豆豆眼与表情", "圆润无棱角身躯", "生动幽默动作"]
+    transfer_features: ["两个小圆点眼睛", "极简单线条嘴巴", "无多余褶皱圆身体", "诙谐治愈神态"]
+    transfer_rule: "高度抽象主体的发型与眼镜，五官简化为经典豆豆眼，保留极简幽默神韵。"
+    avoid: ["复杂美瞳高光", "写实高鼻梁", "复杂写实阴影"]
+
+  - id: "PG-17"
+    name: "锐利硬朗少年体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-17.png"
+    head_ratio: "5.5~6.0 头身"
+    archetype_family: "shonen_angular"
+    summary: "菱形面部下颌、锐利发束与挺拔体态、少年感与热血感强。"
+    example_character: "热血电竞少年"
+    example_is_identity: false
+    exaggeration_targets: ["棱角分明下颌线", "锐利如风发束", "挺拔少年姿态"]
+    transfer_features: ["硬朗多边形剪影", "坚定锐利眼神", "少年挺拔体态", "运动卫衣/队服线条"]
+    transfer_rule: "将主体的五官转为锐角分明的热血少年画风，线条干脆利落。"
+    avoid: ["圆润软塌线条", "慵懒微胖", "过分成熟老成"]
+
+  - id: "PG-18"
+    name: "柔和流线干练体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-18.png"
+    head_ratio: "6.0~6.5 头身"
+    archetype_family: "streamline_executive"
+    summary: "优雅直线与圆角结合、利落风衣/西装、自信从容现代都市感。"
+    example_character: "商务精英导师"
+    example_is_identity: false
+    exaggeration_targets: ["利落风衣/西装线条", "优雅挺拔站姿", "自信从容神情"]
+    transfer_features: ["干净利落的剪裁轮廓", "适度成熟头身比", "从容温和眼神", "现代职业高级感"]
+    transfer_rule: "将主体的面貌与职业装束提炼为优雅干练的现代都市线条，大方得体。"
+    avoid: ["邋遢碎线", "过于幼稚大头", "夸张夸张搞怪姿态"]
+
+  - id: "PG-19"
+    name: "夸张大鞋大掌体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-19.png"
+    head_ratio: "3.5~4.0 头身"
+    archetype_family: "oversized_sneaker"
+    summary: "强调手掌与球鞋体量、收细手腕脚踝、动感与街头张力十足。"
+    example_character: "街舞潮人"
+    example_is_identity: false
+    exaggeration_targets: ["巨大化球鞋轮廓", "张力手掌与手势", "细手腕脚踝对比"]
+    transfer_features: ["手脚巨大化夸张", "纤细关节连接", "动感前倾姿态", "强烈透视张力"]
+    transfer_rule: "放大主体的鞋款与手势，形成手掌球鞋大、身体精干的强烈视觉张力。"
+    avoid: ["小脚细鞋", "呆板平行站姿", "写实均匀比例"]
+
+  - id: "PG-20"
+    name: "复古圆润波普体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-20.png"
+    head_ratio: "3.0~3.5 头身"
+    archetype_family: "rubber_hose_retro"
+    summary: "50-60年代美式卡通圆润管状四肢、无明显关节（橡胶管肢体）、复古波普。"
+    example_character: "复古爵士乐手"
+    example_is_identity: false
+    exaggeration_targets: ["橡胶管式弧线四肢", "派眼(Pie Eyes)或复古五官", "圆手套与白鞋"]
+    transfer_features: ["无骨骼流线肢体", "复古美式弧形轮廓", "夸张大白手套", "复古摇摆姿态"]
+    transfer_rule: "将主体形象置换为 1930s 橡胶管动画风格的圆润无骨骼复古身体。"
+    avoid: ["现代写实关节", "复杂三维阴影", "严肃写实五官"]
+
+  - id: "PG-21"
+    name: "悬浮轻盈精灵体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-21.png"
+    head_ratio: "4.0~4.5 头身"
+    archetype_family: "ethereal_sprite"
+    summary: "纤细脚尖、轻盈微悬浮感、柔美身姿与梦幻治愈。"
+    example_character: "梦幻魔法精灵"
+    example_is_identity: false
+    exaggeration_targets: ["足尖点地或微悬浮", "轻盈飘逸发丝与飘带", "灵动空灵神态"]
+    transfer_features: ["轻盈重心", "纤巧手足", "空灵透亮眼神", "微离地轻盈姿势"]
+    transfer_rule: "将主体的特征赋予轻盈悬浮、梦幻空灵的精灵体态。"
+    avoid: ["沉重粗壮下盘", "笨重硬壳", "粗粝暗黑线条"]
+
+  - id: "PG-22"
+    name: "重甲方块机甲体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-22.png"
+    head_ratio: "4.0~4.5 头身"
+    archetype_family: "armored_block"
+    summary: "方正坚固厚重外壳、无外露脆弱关节、磐石般安全感与科技感。"
+    example_character: "网络安全重甲卫士"
+    example_is_identity: false
+    exaggeration_targets: ["方正几何装甲块面", "厚重护肩与防护板", "坚不可摧站姿"]
+    transfer_features: ["方块几何轮廓", "无脆弱细脖", "稳健宽厚下盘", "科技感发光面板"]
+    transfer_rule: "将主体包裹进方块厚重机甲中，展现工业与安全可靠气质。"
+    avoid: ["纤细流线", "柔软布料过多", "轻浮晃动姿态"]
+
+  - id: "PG-23"
+    name: "随性松弛大长身"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-23.png"
+    head_ratio: "5.5~6.5 头身"
+    archetype_family: "slouch_casual"
+    summary: "垂坠长衣、双手插袋、松弛长线、无拘无束独立艺术家感。"
+    example_character: "自由独立音乐人"
+    example_is_identity: false
+    exaggeration_targets: ["垂坠宽松长裤/风衣", "双手插兜松弛姿态", "微微歪头随性神态"]
+    transfer_features: ["松弛微垂轮廓", "长线垂坠体块", "双手插兜站姿", "慵懒自信神情"]
+    transfer_rule: "把主体的面容特质赋予极具松弛感的垂坠长线条身姿与双手插兜站态。"
+    avoid: ["紧绷军姿", "规整对称", "过度紧身束缚"]
+
+  - id: "PG-24"
+    name: "结构解构先锋体"
+    preview_asset: "nodes/character-design-director/assets/person-form-library/previews/PG-24.png"
+    head_ratio: "5.0~6.0 头身"
+    archetype_family: "deconstructed_avant"
+    summary: "错位几何裁剪、前卫穿搭不对称体块、高辨识度艺术轮廓。"
+    example_character: "Web3买手店主理人"
+    example_is_identity: false
+    exaggeration_targets: ["不对称衣摆与几何切块", "错落层叠体量", "前卫先锋剪影"]
+    transfer_features: ["非对称轮廓构图", "结构错位穿搭", "高辨识度体态剪影", "前卫艺术气场"]
+    transfer_rule: "将主体形象与不对称解构几何服装结合，打造极具辨识度的先锋 IP。"
+    avoid: ["普通无趣对称体恤", "传统规矩站姿", "平庸无张力"]

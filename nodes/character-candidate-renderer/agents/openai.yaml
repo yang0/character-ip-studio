@@ -1,0 +1,5 @@
+interface:
+  display_name: "Character Candidate Renderer"
+  short_description: "Render three distinct full-body character IP candidate images"
+policy:
+  allow_implicit_invocation: false

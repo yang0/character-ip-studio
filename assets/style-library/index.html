@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Character IP Studio 人物渲染媒介库</title>
+  <style>
+    :root { color-scheme: light; font-family: "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8f6f0; color: #1f1f1f; }
+    body { margin: 0; padding: 40px 24px 80px; }
+    main { max-width: 1280px; margin: auto; }
+    header { margin-bottom: 32px; border-bottom: 2px solid #e5e0d3; padding-bottom: 24px; }
+    h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 42px); color: #1a1a1a; letter-spacing: -0.02em; }
+    .intro { margin: 0; color: #5a554a; line-height: 1.7; font-size: 15px; max-width: 900px; }
+    .intro b { color: #8a5c2c; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    article { overflow: hidden; background: #ffffff; border: 1px solid #e2ddd3; border-radius: 18px; box-shadow: 0 6px 20px rgba(0,0,0,0.04); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    article:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(138, 92, 44, 0.12); border-color: #8a5c2c; }
+    img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; background: #eee; }
+    .copy { padding: 16px 18px 20px; }
+    .id { display: inline-block; color: #8a5c2c; font-size: 12px; font-weight: 800; letter-spacing: .08em; background: #fdf5ec; padding: 2px 8px; border-radius: 6px; margin-bottom: 6px; }
+    h2 { margin: 2px 0 8px; font-size: 20px; color: #111; }
+    p { margin: 0; color: #5b574f; font-size: 13.5px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>🎨 人物渲染媒介库 (MS-01 ~ MS-42)</h1>
+      <p class="intro">
+        这是用于精细控制人物画风与画面质感的可选参考库。设计总监默认会自动匹配最契合人设的渲染媒介；
+        如果你在预览后看中某种画风，直接回复对应的 <b>MS 编码（如 MS-32 盲盒棚拍 / MS-27 日系赛璐璐）</b>，
+        设计总监将以该媒介为硬约束重构人物。42 张预览只展示线条、材质、色彩、光影与呈现媒介，不限定人物骨架与五官；
+        每张都是原创成年感人类示例，保持正面全身构图，不使用真人照片、品牌标志或受保护角色。
+      </p>
+    </header>
+    <section class="grid" aria-label="42 种可选人物渲染媒介">
+      <article><img src="previews/MS-01.png" alt="MS-01 极简圆润"><div class="copy"><div class="id">MS-01</div><h2>极简圆润</h2><p>大色块、圆润比例、最稳定的亲和识别。</p></div></article>
+      <article><img src="previews/MS-02.png" alt="MS-02 清透扁平"><div class="copy"><div class="id">MS-02</div><h2>清透扁平</h2><p>干净平涂、轻盈留白、现代数字界面气质。</p></div></article>
+      <article><img src="previews/MS-03.png" alt="MS-03 粉蜡笔撞色"><div class="copy"><div class="id">MS-03</div><h2>粉蜡笔撞色</h2><p>有温度的蜡笔肌理与受控撞色。</p></div></article>
+      <article><img src="previews/MS-04.png" alt="MS-04 彩铅角色"><div class="copy"><div class="id">MS-04</div><h2>彩铅角色</h2><p>柔和彩铅边缘与安静纸面感。</p></div></article>
+      <article><img src="previews/MS-05.png" alt="MS-05 治愈手帐"><div class="copy"><div class="id">MS-05</div><h2>治愈手帐</h2><p>松弛线条、克制自然色、日常陪伴感。</p></div></article>
+      <article><img src="previews/MS-06.png" alt="MS-06 粗线漫画"><div class="copy"><div class="id">MS-06</div><h2>粗线漫画</h2><p>粗圆线与大胆色块，活泼直接。</p></div></article>
+      <article><img src="previews/MS-07.png" alt="MS-07 立体纸雕"><div class="copy"><div class="id">MS-07</div><h2>立体纸雕</h2><p>分层裁纸、浮雕高度与纸艺边缘。</p></div></article>
+      <article><img src="previews/MS-08.png" alt="MS-08 极简手绘线稿"><div class="copy"><div class="id">MS-08</div><h2>极简手绘线稿</h2><p>白底细黑线、少量点色、草图设计感。</p></div></article>
+      <article><img src="previews/MS-09.png" alt="MS-09 手作粘土"><div class="copy"><div class="id">MS-09</div><h2>手作粘土</h2><p>哑光手捏体积、接缝与实体触感。</p></div></article>
+      <article><img src="previews/MS-10.png" alt="MS-10 羊毛毡"><div class="copy"><div class="id">MS-10</div><h2>羊毛毡</h2><p>软绒纤维、朴拙比例、温暖手作感。</p></div></article>
+      <article><img src="previews/MS-11.png" alt="MS-11 像素游戏"><div class="copy"><div class="id">MS-11</div><h2>像素游戏</h2><p>清晰像素格、有限调色板、复古游戏角色感。</p></div></article>
+      <article><img src="previews/MS-12.png" alt="MS-12 拼贴印刷"><div class="copy"><div class="id">MS-12</div><h2>拼贴印刷</h2><p>剪贴大色块、印刷颗粒与套色偏移。</p></div></article>
+      <article><img src="previews/MS-13.png" alt="MS-13 细线手绘"><div class="copy"><div class="id">MS-13</div><h2>细线手绘</h2><p>轻盈细线、少量淡彩、松弛草图感。</p></div></article>
+      <article><img src="previews/MS-14.png" alt="MS-14 软胶玩偶 / 设计玩具"><div class="copy"><div class="id">MS-14</div><h2>软胶玩偶 / 设计玩具</h2><p>哑光软胶、分件接缝与可触摸的潮流收藏感。</p></div></article>
+      <article><img src="previews/MS-15.png" alt="MS-15 手作毛毡"><div class="copy"><div class="id">MS-15</div><h2>手作毛毡</h2><p>短绒纤维、柔软边缘、可触摸的手工质感。</p></div></article>
+      <article><img src="previews/MS-16.png" alt="MS-16 奇幻蓬松绘画"><div class="copy"><div class="id">MS-16</div><h2>奇幻蓬松绘画</h2><p>蓬松边缘、奇幻色光与梦幻绘画笔触。</p></div></article>
+      <article><img src="previews/MS-17.png" alt="MS-17 表现力墨线"><div class="copy"><div class="id">MS-17</div><h2>表现力墨线</h2><p>性格墨线、夸张表情与受控色块。</p></div></article>
+      <article><img src="previews/MS-18.png" alt="MS-18 绘本水彩"><div class="copy"><div class="id">MS-18</div><h2>绘本水彩</h2><p>温柔墨线、透明晕染、儿童绘本亲和感。</p></div></article>
+      <article><img src="previews/MS-19.png" alt="MS-19 纸感块面绘画"><div class="copy"><div class="id">MS-19</div><h2>纸感块面绘画</h2><p>哑光大色块、纸面颗粒与编辑高级感。</p></div></article>
+      <article><img src="previews/MS-20.png" alt="MS-20 经典手绘动画"><div class="copy"><div class="id">MS-20</div><h2>经典手绘动画</h2><p>圆润造型、清晰轮廓、cel 平涂与生动表情。</p></div></article>
+      <article><img src="previews/MS-21.png" alt="MS-21 柔和 3D 家庭动画"><div class="copy"><div class="id">MS-21</div><h2>柔和 3D 家庭动画</h2><p>圆润体积、柔和漫射光与亲和表情。</p></div></article>
+      <article><img src="previews/MS-22.png" alt="MS-22 手绘奇幻动画"><div class="copy"><div class="id">MS-22</div><h2>手绘奇幻动画</h2><p>自然手绘线、水彩气息与诗意奇幻。</p></div></article>
+      <article><img src="previews/MS-23.png" alt="MS-23 中国传统彩绘"><div class="copy"><div class="id">MS-23</div><h2>中国传统彩绘</h2><p>白描线条、矿物色平涂与东方装饰性轮廓。</p></div></article>
+      <article><img src="previews/MS-24.png" alt="MS-24 二维民间剪纸"><div class="copy"><div class="id">MS-24</div><h2>二维民间剪纸</h2><p>薄纸平面、镂空纹样与节奏化剪纸边缘。</p></div></article>
+      <article><img src="previews/MS-25.png" alt="MS-25 高饱和绒毛 3D"><div class="copy"><div class="id">MS-25</div><h2>高饱和绒毛 3D</h2><p>短密绒毛、高饱和玩具色、暖棚拍光和奶油背景。</p></div></article>
+      <article><img src="previews/MS-26.png" alt="MS-26 极简怪趣墨线"><div class="copy"><div class="id">MS-26</div><h2>极简怪趣墨线</h2><p>粗细不均黑墨线、稀疏黑块、奶油纸面与冷幽默节奏。</p></div></article>
+      <article><img src="previews/MS-27.png" alt="MS-27 日系二次元赛璐璐"><div class="copy"><div class="id">MS-27</div><h2>日系二次元赛璐璐</h2><p>精致清透线稿、动漫高光美型与清爽层次。</p></div></article>
+      <article><img src="previews/MS-28.png" alt="MS-28 赛博荧光机能"><div class="copy"><div class="id">MS-28</div><h2>赛博荧光机能</h2><p>深色暗调底、高亮霓虹光带与未来科技质感。</p></div></article>
+      <article><img src="previews/MS-29.png" alt="MS-29 积木潮玩"><div class="copy"><div class="id">MS-29</div><h2>积木潮玩</h2><p>彩色拼装积木、圆柱颗粒、模块化关节与塑料色块。</p></div></article>
+      <article><img src="previews/MS-30.png" alt="MS-30 布偶手作"><div class="copy"><div class="id">MS-30</div><h2>布偶手作</h2><p>布料织纹、填充体积、手工缝线和柔软布偶边缘。</p></div></article>
+      <article><img src="previews/MS-31.png" alt="MS-31 3D 皮克斯动画"><div class="copy"><div class="id">MS-31</div><h2>3D 皮克斯动画</h2><p>工业级电影 3D 动画质感、柔和皮肤次表面散射与生动眼神。</p></div></article>
+      <article><img src="previews/MS-32.png" alt="MS-32 3D 盲盒棚拍"><div class="copy"><div class="id">MS-32</div><h2>3D 盲盒棚拍</h2><p>高品质潮玩 PVC/树脂质感、专业影棚柔光与收藏品级别细节。</p></div></article>
+      <article><img src="previews/MS-33.png" alt="MS-33 奶油软萌 3D"><div class="copy"><div class="id">MS-33</div><h2>奶油软萌 3D</h2><p>低对比奶油色、柔和漫射光和干净圆润的 3D 表面。</p></div></article>
+      <article><img src="previews/MS-34.png" alt="MS-34 韩漫高光美型"><div class="copy"><div class="id">MS-34</div><h2>韩漫高光美型</h2><p>高光发丝、清冷面部光影、都市时装条漫质感。</p></div></article>
+      <article><img src="previews/MS-35.png" alt="MS-35 复古 CityPop 插画"><div class="copy"><div class="id">MS-35</div><h2>复古 CityPop 插画</h2><p>80年代霓虹复古色调、胶印网点、都市浪漫主义画风。</p></div></article>
+      <article><img src="previews/MS-36.png" alt="MS-36 质感水粉厚涂"><div class="copy"><div class="id">MS-36</div><h2>质感水粉厚涂</h2><p>浓郁色块笔触、油画棒/水粉肌理、艺术人文温度。</p></div></article>
+      <article><img src="previews/MS-37.png" alt="MS-37 简笔涂鸦"><div class="copy"><div class="id">MS-37</div><h2>简笔涂鸦</h2><p>粗而柔软的手绘线、圆润大头和极简五官，配少量低饱和点色。</p></div></article>
+      <article><img src="previews/MS-38.png" alt="MS-38 清透扁平肖像"><div class="copy"><div class="id">MS-38</div><h2>清透扁平肖像</h2><p>干净大色块、夸张黑色椭圆眼与少量平面明暗的现代扁平人物。</p></div></article>
+      <article><img src="previews/MS-39.png" alt="MS-39 粉蜡笔撞色肖像"><div class="copy"><div class="id">MS-39</div><h2>粉蜡笔撞色肖像</h2><p>厚重粉蜡笔/油画棒笔触、圆形色块眼睛与高饱和撞色。</p></div></article>
+      <article><img src="previews/MS-40.png" alt="MS-40 彩铅换装小人"><div class="copy"><div class="id">MS-40</div><h2>彩铅换装小人</h2><p>柔灰彩铅轮廓、纸张纤维和低饱和糖果色，完整展示服装鞋袜。</p></div></article>
+      <article><img src="previews/MS-41.png" alt="MS-41 治愈手帐小剧场"><div class="copy"><div class="id">MS-41</div><h2>治愈手帐小剧场</h2><p>松弛细线、淡腮红、克制自然色和大留白的陪伴感人物插画。</p></div></article>
+      <article><img src="previews/MS-42.png" alt="MS-42 粗线撞色漫画"><div class="copy"><div class="id">MS-42</div><h2>粗线撞色漫画</h2><p>极粗统一黑描边、图形化五官和高饱和纯色背景的强记忆漫画人物。</p></div></article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,7 +1,6 @@
 interface:
-  display_name: "角色 IP 工作室"
-  short_description: "从参考图制作统一的角色素材套件"
-  default_prompt: "Use $character-ip-studio to create a reusable character asset kit from an uploaded reference image."
-
+  display_name: "Character IP Studio"
+  short_description: "Coordinate original character and person IP candidates from photos, folders, URLs, or briefs"
+  default_prompt: "Use $character-ip-studio to create three distinct complete character IP candidates from my photo or character brief."
 policy:
   allow_implicit_invocation: true

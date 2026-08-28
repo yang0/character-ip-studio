@@ -1,0 +1,5 @@
+interface:
+  display_name: "Character Revision Director"
+  short_description: "Holistically redesign character direction based on user feedback and codes"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Character Delivery Review"
+  short_description: "Audit human anatomy QA and deliver candidates with interactive gallery links"
+policy:
+  allow_implicit_invocation: false

@@ -1,138 +1,87 @@
-# Character IP Studio
+# Character IP Studio (人物 IP 设计工作室) 👤🎨
 
-![GitHub Stars](https://img.shields.io/github/stars/Smidle/character-ip-studio?style=flat&label=Stars)
-![Repository Views](https://img.shields.io/badge/Views%20%28last%2014%20days%29-0-2ea44f?style=flat)
+> **0 门槛 · 丢入照片或人设，一键生成 3 套高水准原创人物 IP！**  
+> 专为个人品牌、独立开发者、博主创作者、产品主理人打造的专属人物 IP 自动化设计引擎。自动提炼身份锁、直接渲染全身大图、严苛人体解剖质检、报暗号一键定稿。
 
-从一张参考图出发，制作一套可复用的角色 IP 素材。它适合像素艺术、轻松卡通、现代插画和其他由用户确认的视觉方向，而不局限于任何单一角色比例或风格。
+<div align="center">
 
-## 能做什么
+| 3D 盲盒棚拍 (MS-32) | 日系二次元赛璐璐 (MS-27) | 羊毛毡手作 (MS-10) | 治愈水彩插画 (MS-18) |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/style-library/previews/MS-32.png" width="180" alt="盲盒棚拍" /> | <img src="assets/style-library/previews/MS-27.png" width="180" alt="日系赛璐璐" /> | <img src="assets/style-library/previews/MS-10.png" width="180" alt="羊毛毡" /> | <img src="assets/style-library/previews/MS-18.png" width="180" alt="治愈水彩" /> |
 
-- 用统一的选择题确认创意方向，再开始绘制。
-- 建立前、侧、背三视图，作为整套角色素材的视觉基准。
-- 输出 8 张独立姿势图，适用于聊天、社交媒体和品牌视觉。
-- 生成角色说明与逐项质量审核；用户确认后才标记为最终交付。
-- 支持透明底色的贴纸制作流程。
+</div>
 
-## 工作流程
+---
 
-```text
-创意选择 → 角色三视图 → 8 个姿势 → 质量审核 → 用户确认 → 交付
-```
+## ✨ 有手就能做：3 步极简人物创作流
 
-## 创意选择题
-
-每次创建新形象时，技能都会先提出以下 7 道题。回复选项编号即可；选择“其他”时补充说明。
-
-1. 画风
-   - A. 轻松可爱的卡通风
-   - B. 像素艺术
-   - C. 现代插画
-   - D. 其他（请说明）
-2. 身材设定
-   - A. 迷你卡通比例
-   - B. 写实偏简化的成人比例
-   - C. 以参考图身材为准
-   - D. 其他（请说明）
-3. 画面细节
-   - A. 简洁色块与清楚线条
-   - B. 明显的方格像素与块状明暗
-   - C. 细腻像素与丰富层次
-   - D. 复古低分彩色风格
-   - E. 其他（请说明）
-4. 色彩策略
-   - A. 原样保留参考图的色彩
-   - B. 以参考图为基础强化主色
-   - C. 自定义（请说明）
-5. 画布底色
-   - A. 明亮纯色
-   - B. 透明
-   - C. 其他（请说明）
-6. 角色记忆点
-   - A. 完整保留参考图的外观特征
-   - B. 仅保留指定特征（请列出）
-   - C. 其他（请说明）
-7. 使用目的
-   - A. 聊天贴纸
-   - B. 社交媒体内容
-   - C. 品牌视觉资产
-   - D. 其他（请说明）
-
-示例回复：`1B，2C，3B，4A，5A，6A，7C`。
-
-## 示例：像素风个人 IP
-
-以下素材来自本项目的一次实际创作：保留黑色棒球帽、墨镜、灰色 T 恤和深色裤装，以参考图比例和粗颗粒像素风呈现。
-
-**三视图**
-
-![像素风个人 IP 三视图](examples/pixel-ip/model-sheet.png)
-
-**表情与动作**
-
-| 打招呼 | 点赞 | 思考 | 惊讶 |
-| --- | --- | --- | --- |
-| ![打招呼](examples/pixel-ip/pose-greeting.png) | ![点赞](examples/pixel-ip/pose-positive.png) | ![思考](examples/pixel-ip/pose-considering.png) | ![惊讶](examples/pixel-ip/pose-surprise.png) |
-
-| 专注 | 难过 | 坚定 | 收到 |
-| --- | --- | --- | --- |
-| ![专注](examples/pixel-ip/pose-focus.png) | ![难过](examples/pixel-ip/pose-upset.png) | ![坚定](examples/pixel-ip/pose-firm.png) | ![收到](examples/pixel-ip/pose-acknowledged.png) |
-
-## 快速开始
-
-安装技能后，上传一张人物或角色参考图，并输入：
+不用写复杂的 Prompt，不用纠结头身比和画风，AI 设计总监全程操刀：
 
 ```text
-使用 $character-ip-studio，基于这张图制作一套角色 IP 素材。
+📸/📁 1. 丢入自拍照片或人设需求  ──▶  🎨 2. 直接交付 3 套完整人物 IP 候选  ──▶  🚀 3. 报个暗号微调并定稿
 ```
 
-## 产出文件
+### 1️⃣ 第一步：扔给它一张照片或人设需求 📸📁
+系统支持两种输入模式，自动提炼**人物身份锁 (Identity Lock)**：
+- **模式 1：图片输入（真人自拍 / 证件照 / 现有卡通图片）**：**做 IP 不是复刻照片！** 系统自动剥离并丢弃原照片里的普通便装/居家服，仅提取五官形态、发型轮廓、神态气质与独特标志（如眼镜/痣/呆毛），基于面相气质大胆推测其审美品味与潮流风格，为其量身定制最契合的高级服装与画风！
+- **模式 2：非图片输入（网页链接 / 文件夹 / 文本人设）**：自动提炼角色背景、职业符号、性格气质与视觉锚点。
 
-```text
-model-sheet.png
-pose-greeting.png
-pose-positive.png
-pose-considering.png
-pose-surprise.png
-pose-focus.png
-pose-upset.png
-pose-firm.png
-pose-acknowledged.png
-identity-notes.md
-quality-review.md
-```
+---
 
-所有文件会放在同一个交付目录中；除非明确要求，否则不会压缩。
+### 2️⃣ 第二步：AI 总监直接交付 3 套大胆高阶原创 IP 候选 🎨
+**拒绝只有文字的无聊提案！拒绝平庸保守选项！** 设计总监内部规划 3 种充满想象力的高概念角色系统，直接渲染 **A / B / C 三套全身正视独立人物 IP 候选图**（支持 1:1 或 2:3 竖图自适应）：
+- **🌟 候选 A（气场觉醒 · Signature Essence）**：深入挖掘人物内在神态与气质，量身打造顶奢/高定级的标志性专属服装与质感画风；
+- **🚀 候选 B（平行宇宙 · Parallel Universe）**：基于气质推断，将人物跃迁至充满想象力的强设定世界观穿搭（如机能极客/赛博先锋/废土领航/新中式仙雅）；
+- **🎭 候选 C（潮玩先锋 · Avant-Garde Art）**：想象力最大化！破格体态比例（PG）、前卫解构服装与非凡材质媒介（MS）的极致艺术碰撞。
 
-## 开源数据
+---
 
-### Star 记录
+### 3️⃣ 第三步：报个暗号轻松改，满意即定稿 🚀
+觉得某个方向不错，但想要换个头身比或材质？只要报个暗号或说一句大白话：
+- 🗣️ *“喜欢 A 的五官，能不能换成三头身街头体型（暗号 `PG-02`）配 3D 盲盒质感（暗号 `MS-32`）？”*
+- 🗣️ *“选 B，换成韩漫高冷大长腿画风（暗号 `PG-06` + `MS-34`）！”*
 
-当前 Star：**0**（统计时间：2026-07-16）
+设计总监会**对整个人物形象进行全局重新设计**（拒绝粗糙的局部打补丁！），严苛质检后一键交付最终成品：
+满意后自动输出至标准文件：`assets/character-ip/character.png` 🎉
 
-![Star 历史趋势](https://api.star-history.com/svg?repos=Smidle/character-ip-studio&type=Date)
+---
 
-### 访问记录
+## 📚 灵感宝库：两大即开即用交互图库
 
-GitHub 原生访问统计只保存最近 14 天。下表是本次更新时直接读取到的页面访问记录。
+不知道想要什么感觉？点击下方本地 HTML 图库，看中哪个直接把编号发给 AI 即可！
 
-| 日期（UTC） | 页面访问 | 独立访客 |
-| --- | ---: | ---: |
-| 2026-07-02 | 0 | 0 |
-| 2026-07-03 | 0 | 0 |
-| 2026-07-04 | 0 | 0 |
-| 2026-07-05 | 0 | 0 |
-| 2026-07-06 | 0 | 0 |
-| 2026-07-07 | 0 | 0 |
-| 2026-07-08 | 0 | 0 |
-| 2026-07-09 | 0 | 0 |
-| 2026-07-10 | 0 | 0 |
-| 2026-07-11 | 0 | 0 |
-| 2026-07-12 | 0 | 0 |
-| 2026-07-13 | 0 | 0 |
-| 2026-07-14 | 0 | 0 |
-| 2026-07-15 | 0 | 0 |
-| **近 14 天合计** | **0** | **0** |
+### 📐 24 种人物外形体态库 (PG-01 ~ PG-24)
+> 涵盖 Q 版盲盒体、3 头身街头潮玩体、5 头身欧美动画体、6~7 头身日韩漫美型体、极客竹竿体、倒三角力量体等 24 种专业人物体态与头身比。  
+> 🔗 **[点击在浏览器打开 24 种人物外形交互图库 (HTML)](nodes/character-design-director/assets/person-form-library/index.html)**
 
-## 致谢
+<div align="center">
 
-感谢 [DannyZZ2/q-character-generator](https://github.com/DannyZZ2/q-character-generator) 的创作者提供工作流启发。本项目在此基础上进行了独立二次创作：交互问卷、文档结构、交付命名和提示写法均已重新设计，以服务更广泛的角色 IP 素材制作。
+| PG-01 Q版二头身盲盒体 | PG-02 三头身街头潮玩体 | PG-06 七头身韩漫时尚体 | PG-10 竹竿细长极客体 |
+| :---: | :---: | :---: | :---: |
+| <img src="nodes/character-design-director/assets/person-form-library/previews/PG-01.png" width="170" alt="PG-01" /> | <img src="nodes/character-design-director/assets/person-form-library/previews/PG-02.png" width="170" alt="PG-02" /> | <img src="nodes/character-design-director/assets/person-form-library/previews/PG-06.png" width="170" alt="PG-06" /> | <img src="nodes/character-design-director/assets/person-form-library/previews/PG-10.png" width="170" alt="PG-10" /> |
+
+</div>
+
+---
+
+### 🎨 42 种人物渲染媒介库 (MS-01 ~ MS-42)
+> 涵盖 3D 盲盒棚拍、日系赛璐璐、韩漫高光、现代极简矢量、手作黏土、羊毛毡、国风彩绘、复古 CityPop 等 42 种工业级材质渲染。  
+> 🔗 **[点击在浏览器打开 42 种渲染媒介交互图库 (HTML)](assets/style-library/index.html)**
+
+<div align="center">
+
+| MS-01 极简圆润 | MS-09 手作粘土 | MS-27 日系二次元赛璐璐 | MS-32 3D 盲盒棚拍 |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/style-library/previews/MS-01.png" width="170" alt="MS-01" /> | <img src="assets/style-library/previews/MS-09.png" width="170" alt="MS-09" /> | <img src="assets/style-library/previews/MS-27.png" width="170" alt="MS-27" /> | <img src="assets/style-library/previews/MS-32.png" width="170" alt="MS-32" /> |
+
+</div>
+
+---
+
+## 🔍 严格人体解剖与五官 QA：拒绝 AI 畸变多指
+
+专为人物 IP 定制的严苛质检规则：
+- 🖐️ **手部与手指**：严格每只手 **5 根手指**（卡通特定 4 指除外），关节结构自然，拇指朝向正确，严禁多指、缺指、粘连与融化；
+- 👀 **面部与五官**：双眼对焦一致，神态自然，五官立体对称，无 AI 溶烂与死鱼眼；
+- 🦵 **肢体与关节**：肩部、手肘、膝盖受力正常，颈部连接自然，无多余肢体或浮空残影；
+- 👔 **全身与构图**：按方案使用 1:1 或 2:3 竖图，全身单主体完整呈现，纯净背景留有呼吸边距。

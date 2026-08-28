@@ -1,0 +1,5 @@
+interface:
+  display_name: "Character Intake"
+  short_description: "Ingest dual-input materials and extract character identity locks"
+policy:
+  allow_implicit_invocation: false

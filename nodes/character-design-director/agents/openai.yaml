@@ -1,0 +1,5 @@
+interface:
+  display_name: "Character Design Director"
+  short_description: "Plan and score three distinct character IP directions with PG and MS mappings"
+policy:
+  allow_implicit_invocation: false
